@@ -1,0 +1,42 @@
+/* কাস্টম স্টাইল */
+body { 
+    font-family: 'Hind Siliguri', sans-serif; 
+    background-color: #f8f9fa; 
+}
+
+.navbar-brand { 
+    font-weight: 700; 
+    color: #0d6efd !important; 
+}
+
+.hero-section { 
+    padding: 50px 0; 
+    background: #fff; 
+    border-bottom: 1px solid #dee2e6; 
+}
+
+.sidebar-box { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+    border: 1px solid #eee; 
+}
+
+.category-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    color: #0d6efd;
+}
